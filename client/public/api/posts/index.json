@@ -1,5 +1,125 @@
 [
   {
+    "slug": "lln-clt",
+    "title": "LLN & CLT",
+    "date": "2027-02-18",
+    "description": "Law of Large Numbers: sample mean → μ as n → ∞; Central Limit Theorem: x̄ ~ N(μ, σ²/n) regardless of population shape",
+    "tags": [
+      "Statistik",
+      "Inferential Statistics",
+      "Data Science"
+    ],
+    "content": ""
+  },
+  {
+    "slug": "p-values",
+    "title": "P-Values",
+    "date": "2027-02-11",
+    "description": "Definition and interpretation of p-value, α = 0.05 threshold, common misinterpretations, and limitations (p-hacking, effect size)",
+    "tags": [
+      "Statistik",
+      "Inferential Statistics",
+      "Data Science"
+    ],
+    "content": ""
+  },
+  {
+    "slug": "hypothesis-testing",
+    "title": "Hypothesis Testing",
+    "date": "2027-02-04",
+    "description": "Null vs alternative hypotheses, test statistics, p-value and critical value approaches, one-tailed vs two-tailed tests",
+    "tags": [
+      "Statistik",
+      "Inferential Statistics",
+      "Data Science"
+    ],
+    "content": ""
+  },
+  {
+    "slug": "confidence-intervals",
+    "title": "Confidence Intervals",
+    "date": "2027-01-28",
+    "description": "Point estimate ± margin of error: 95% CI, z*SE vs t*SE, interpretation, and sample size effects on width",
+    "tags": [
+      "Statistik",
+      "Inferential Statistics",
+      "Data Science"
+    ],
+    "content": ""
+  },
+  {
+    "slug": "linear-regression",
+    "title": "Linear Regression & OLS",
+    "date": "2027-01-21",
+    "description": "Simple linear regression: OLS criterion, slope β₁ = Cov(x,y)/Var(x), intercept β₀ = ȳ - β₁x̄, and R² interpretation",
+    "tags": [
+      "Statistik",
+      "Regression",
+      "Data Science"
+    ],
+    "content": ""
+  },
+  {
+    "slug": "bayes-theorem",
+    "title": "Bayes' Theorem",
+    "date": "2027-01-14",
+    "description": "Bayesian updating: P(A|B) = P(B|A)P(A)/P(B), prior/likelihood/posterior, with diagnostic testing example",
+    "tags": [
+      "Statistik",
+      "Probability",
+      "Data Science"
+    ],
+    "content": ""
+  },
+  {
+    "slug": "probability-distributions",
+    "title": "Probability Distributions",
+    "date": "2027-01-07",
+    "description": "Discrete and continuous distributions: uniform, normal, exponential; PDF vs CDF; properties and expected value",
+    "tags": [
+      "Statistik",
+      "Probability Distributions",
+      "Data Science"
+    ],
+    "content": ""
+  },
+  {
+    "slug": "covariance-correlation",
+    "title": "Covariance and Correlation",
+    "date": "2026-12-24",
+    "description": "Measuring joint variability: covariance, correlation coefficient, interpretation of strength and direction (-1 to 1)",
+    "tags": [
+      "Statistik",
+      "Probability",
+      "Data Science"
+    ],
+    "content": ""
+  },
+  {
+    "slug": "mean-variance-std",
+    "title": "Mean, Variance, and Standard Deviation",
+    "date": "2026-12-17",
+    "description": "Core measures of center and spread: sample mean, population variance, standard deviation, and their computational formulas",
+    "tags": [
+      "Statistik",
+      "Descriptive Statistics",
+      "Data Science"
+    ],
+    "content": ""
+  },
+  {
+    "slug": "random-variables",
+    "title": "Random Variables",
+    "date": "2026-12-10",
+    "description": "Understanding random variables: discrete vs continuous, PMF, PDF, expected value, and variance for data science applications",
+    "tags": [
+      "Statistik",
+      "Probability",
+      "Data Science"
+    ],
+    "content": ""
+  },
+  {
     "slug": "bersihkan-harga-power-query",
     "title": "Bersihkan File Harga Supplier dengan Power Query: Gabung Tiga File Beda Format Jadi Satu Tabel",
     "date": "2026-09-15",
