@@ -1,12 +1,12 @@
 {
   "slug": "probability-distributions",
-  "title": "Probability Distributions",
-  "date": "2027-01-07",
-  "description": "Discrete and continuous distributions: uniform, normal, exponential; PDF vs CDF; properties and expected value",
+  "title": "Statistika untuk Data Sains: Probability Distribution Functions",
+  "date": "2026-12-10",
+  "description": "",
   "tags": [
-    "Statistik",
-    "Probability Distributions",
-    "Data Science"
+    "statistika",
+    "probability-distribution",
+    "data-science"
   ],
-  "content": ""
+  "content": "\n## Pengenalan\n\nFungsi distribusi peluang adalah fungsi yang menggambarkan semua nilai yang mungkin diambil oleh sebuah variabel acak beserta peluangnya. Fungsi ini harus memenuhi dua syarat. Pertama, setiap peluang harus berada di antara nol dan satu. Kedua, jumlah dari semua peluang harus sama dengan satu.\n\n## Distribusi Diskret dan Kontinu\n\nDistribusi diskret menggambarkan proses acak yang hasilnya bisa dihitung, seperti jumlah pelanggan yang datang dalam satu jam. Distribusi kontinu menggambarkan proses acak yang hasilnya tidak bisa dihitung satu per satu, seperti suhu udara.\n\n## Beberapa Distribusi Diskret\n\nDistribusi binomial menggambarkan jumlah keberhasilan dari sejumlah percobaan yang hasilnya hanya berhasil atau gagal. Contohnya adalah jumlah koin yang menunjukkan kepala dari sepuluh kali lemparan.\n\nDistribusi Poisson menggambarkan jumlah kejadian dalam satu periode waktu tertentu. Contohnya adalah jumlah tamu yang datang ke restoran dalam satu jam, dengan catatan rata-rata kedatangannya diketahui.\n\n## Beberapa Distribusi Kontinu\n\nDistribusi normal adalah distribusi kontinu yang paling terkenal. Bentuknya seperti lonceng dan simetris terhadap rata-ratanya. Distribusi ini sering dipakai untuk memodelkan tinggi badan, nilai ujian, dan banyak data alam maupun sosial. Distribusi normal menjadi dasar dari banyak metode statistika yang akan kita pelajari nanti.\n\n## Kesimpulan\n\nMemahami distribusi peluang membantu kita memilih metode analisis yang tepat. Setiap distribusi punya karakter dan asumsi sendiri, dan memilih distribusi yang sesuai membuat kesimpulan kita jauh lebih dapat dipercaya.\n"
 }

@@ -1,12 +1,12 @@
 {
   "slug": "mean-variance-std",
-  "title": "Mean, Variance, and Standard Deviation",
-  "date": "2026-12-17",
-  "description": "Core measures of center and spread: sample mean, population variance, standard deviation, and their computational formulas",
+  "title": "Statistika untuk Data Sains: Mean, Variance, and Standard Deviation",
+  "date": "2026-12-10",
+  "description": "",
   "tags": [
-    "Statistik",
-    "Descriptive Statistics",
-    "Data Science"
+    "statistika",
+    "mean",
+    "data-science"
   ],
-  "content": ""
+  "content": "\n## Pengenalan\n\nSebelum menganalisis data, ada dua hal yang perlu kita pahami. Hal pertama adalah ukuran pemusatan, yang paling umum adalah mean atau rata-rata. Hal kedua adalah ukuran penyebaran, yaitu variance dan standard deviation.\n\n## Populasi dan Sampel\n\nPopulasi adalah seluruh data yang ingin kita pelajari. Biasanya jumlahnya sangat besar. Sampel adalah sebagian kecil dari populasi yang kita ambil untuk dipelajari. Kita memakai sampel karena mempelajari seluruh populasi sering kali tidak mungkin atau terlalu mahal. Supaya hasilnya bisa dipercaya, sampel yang kita ambil harus benar-benar mewakili populasinya.\n\n## Mean\n\nMean adalah nilai pusat dari sekumpulan angka. Cara menghitungnya adalah menjumlahkan semua angka lalu membaginya dengan banyaknya angka. Mean sering dipakai untuk memperkirakan rata-rata populasi dari data sampel.\n\n## Variance dan Standard Deviation\n\nVariance mengukur seberapa jauh data tersebar dari rata-ratanya. Semakin besar variance, semakin jauh data tersebar. Standard deviation adalah akar dari variance. Keunggulan standard deviation adalah satuannya sama dengan satuan data aslinya, sehingga jauh lebih mudah diinterpretasikan dibanding variance.\n\nAda perbedaan antara menghitung untuk populasi dan untuk sampel. Untuk sampel, kita memakai pembagi yang sedikit berbeda supaya perkiraannya lebih akurat. Perbedaan ini sering disebut degrees of freedom.\n\n## Kesimpulan\n\nMean memberi tahu kita di mana pusat datanya, sedangkan variance dan standard deviation memberi tahu seberapa lebar data itu tersebar. Dua hal ini adalah bekal wajib sebelum masuk ke uji hipotesis, regresi, atau analisis yang lebih dalam.\n"
 }

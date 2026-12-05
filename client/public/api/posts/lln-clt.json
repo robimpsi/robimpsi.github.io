@@ -1,12 +1,14 @@
 {
   "slug": "lln-clt",
-  "title": "LLN & CLT",
-  "date": "2027-02-18",
-  "description": "Law of Large Numbers: sample mean → μ as n → ∞; Central Limit Theorem: x̄ ~ N(μ, σ²/n) regardless of population shape",
+  "title": "Statistika untuk Data Sains: LLN & Central Limit Theorem",
+  "date": "2026-12-10",
+  "description": "",
   "tags": [
-    "Statistik",
-    "Inferential Statistics",
-    "Data Science"
+    "statistika",
+    "LLN",
+    "CLT",
+    "inferensial",
+    "data-science"
   ],
-  "content": ""
+  "content": "\n## Pengenalan\n\nStatistika inferensial memakai data sampel untuk menarik kesimpulan tentang populasi. Dua teorema besar yang menopangnya adalah hukum bilangan besar dan teorema limit pusat.\n\n## Hukum Bilangan Besar\n\nHukum bilangan besar menyatakan bahwa semakin besar sampel yang kita ambil, semakin dekat rata-rata sampel itu ke rata-rata populasi. Dengan kata ini, jika kita terus menambah jumlah data, perkiraan kita akan semakin mendekati nilai yang sebenarnya. Inilah alasan mengapa survei dengan sampel besar lebih dipercaya daripada sampel kecil.\n\n## Teorema Limit Pusat\n\nTeorema limit pusat menyatakan hal yang berbeda tetapi sama pentingnya. Teorema ini mengatakan bahwa jika sampelnya cukup besar, sebaran rata-rata sampel akan mendekoti bentuk lonceng atau distribusi normal, walaupun bentuk sebaran populasi aslinya sama sekali tidak normal. Hal ini berlaku tanpa peduli populasi aslinya menyebar seperti apa.\n\n## Mengapa Keduanya Penting\n\nKedua teorema ini menjadi alasan mengapa kita bisa memakai distribusi normal untuk membuat interval keyakinan dan melakukan uji hipotesis. Tanpa keduanya, sebagian besar metode statistika inferensial tidak akan berdiri.\n\n## Hubungan Keduanya\n\nHukum bilangan besar memberi tahu kita bahwa rata-rata sampel akan menuju rata-rata populasi. Teorema limit pusat memberi tahu kita bentuk sebaran dari rata-rata sampel itu sendiri ketika jumlah datanya besar. Keduanya saling melengkapi.\n\n## Kesimpulan\n\nPemahaman tentang hukum bilangan besar dan teorema limit pusat membuat kita lebih percaya diri ketika menarik kesimpulan dari data. Keduanya adalah fondasi dari hampir semua analisis inferensial yang kita lakukan sehari-hari.\n"
 }

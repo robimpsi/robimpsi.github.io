@@ -1,12 +1,13 @@
 {
   "slug": "p-values",
-  "title": "P-Values",
-  "date": "2027-02-11",
-  "description": "Definition and interpretation of p-value, α = 0.05 threshold, common misinterpretations, and limitations (p-hacking, effect size)",
+  "title": "Statistika untuk Data Sains: P-Values",
+  "date": "2026-12-10",
+  "description": "",
   "tags": [
-    "Statistik",
-    "Inferential Statistics",
-    "Data Science"
+    "statistika",
+    "p-value",
+    "signifikansi",
+    "data-science"
   ],
-  "content": ""
+  "content": "\n## Pengenalan\n\nNilai p adalah salah satu angka yang paling sering dipakai, sekaligus paling sering disalahpahami, dalam statistika. Nilai ini mengukur seberapa mustahil hasil yang kita dapat jika sebenarnya tidak ada pengaruh apa pun.\n\n## Arti Sebenarnya\n\nNilai p adalah peluang mendapatkan hasil yang sama ekstrem atau lebih ekstrem dari yang kita amati, dengan asumsi hipotesis nol benar. Semakin kecil nilai p, semakin kuat bukti bahwa ada sesuatu yang nyata.\n\n## Membandingkan dengan Ambang\n\nNilai p dibandingkan dengan tingkat signifikansi yang sudah ditetapkan sebelumnya, biasanya lima persen, satu persen, atau sepuluh persen. Jika nilai p lebih kecil dari ambang itu, hipotesis nol ditolak. Jika lebih besar, hipotesis nol tidak ditolak.\n\n## Salah Paham yang Umum\n\nAda beberapa salah paham yang perlu dihindari. Nilai p bukanlah peluang bahwa hipotesis nol benar. Nilai p juga bukan peluang bahwa hipotesis alternatif benar. Nilai p hanya mengukur bukti terhadap hipotesis nol, bukan peluang kebenarannya.\n\n## Keterbatasan\n\nNilai p punya beberapa keterbatasan penting. Pertama, nilainya sangat dipengaruhi ukuran sampel. Sampel yang sangat besar bisa menghasilkan nilai p yang kecil meski pengaruhnya sepele. Sebaliknya, sampel yang kecil bisa gagal mendeteksi pengaruh yang sebenarnya besar. Kedua, nilai p bukan ukuran besar pengaruh atau pentingnya pengaruh secara praktis. Ketiga, ada kebiasaan buruk memilih-milih analisis sampai nilai p-nya di bawah ambang, yang membuat hasilnya sulit diulang.\n\n## Kesimpulan\n\nNilai p berguna, tetapi tidak boleh dipakai sendirian. Nilai ini perlu dibaca bersama ukuran besar pengaruh dan interval keyakinan agar keputusan yang kita ambil benar-benar sehat.\n"
 }
